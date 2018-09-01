@@ -5,8 +5,7 @@ while [ $dado != "0"];
 done
 	echo "Conectando máquina 1"
 		nc 7.7.7.2 5555 &
-	echo "Conectando máquina 2"
-		#ssh -l 2.2.2.1 &		
+	echo "Conectando máquina 2"	
 		nc 7.7.7.2 5555 &
 
 	cont=0;
