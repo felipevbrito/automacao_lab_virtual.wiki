@@ -1,3 +1,4 @@
+
 #! /bin/bash
 echo "Digte 1 para começar, 0 para sair"
 read dado;
