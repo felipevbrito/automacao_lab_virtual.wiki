@@ -7,7 +7,6 @@ done
 		nc 7.7.7.2 5555 &
 	echo "Conectando máquina 2"	
 		nc 7.7.7.2 5555 &
-
 	cont=0;
 	while [ "$cont"!="3" ];
 	do
