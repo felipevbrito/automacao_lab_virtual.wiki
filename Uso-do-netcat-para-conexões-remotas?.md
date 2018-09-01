@@ -1,5 +1,5 @@
-
 #! /bin/bash
+
 echo "Digte 1 para começar, 0 para sair"
 read dado;
 while [ $dado != "0"];
@@ -8,6 +8,7 @@ done
 		nc 7.7.7.2 5555 &
 	echo "Conectando máquina 2"	
 		nc 7.7.7.2 5555 &
+
 	cont=0;
 	while [ "$cont"!="3" ];
 	do
